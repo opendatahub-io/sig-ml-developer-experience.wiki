@@ -4,4 +4,5 @@
 * Review what we have been working on and what is coming soon
     * Habana & Improved Accelerator Support
     * Explainability - Model Bias
+    * Bug fixes & `field-priority` labelled issues
 * Incubation process vs main releases

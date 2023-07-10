@@ -6,3 +6,4 @@
     * Explainability - Model Bias
     * Bug fixes & `field-priority` labelled issues
 * Incubation process vs main releases
+* Open forum and other items

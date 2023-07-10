@@ -1,6 +1,6 @@
 ## Website
 
-View our information on our website, https://opendatahub.io!
+View our blogs, get information on the community, and to get the latest information on ODH, be sure to check out our website https://opendatahub.io!
 
 We have a mailing list & calendar details for more ways to connect with us!
 

@@ -16,9 +16,9 @@ You can find the meeting on
 * Every 4 weeks on Tuesdays
 * 8am EST
 
-### Agenda
+### Meeting Agendas / Notes
 
-* 2023-07-11 - Agenda Wiki (coming soon)
+* [2023-07-11 - Agenda](https://github.com/opendatahub-io/sig-ml-developer-experience/wiki/2023%E2%80%9007%E2%80%9011-Agenda-Notes)
 
 Reach out to us on the ODH Slack room [#sig-ml-developer-experience](https://odh-io.slack.com/archives/C03P2A9PHCG) if you'd like to talk about the agenda items outside of the SIG Meeting. 
 

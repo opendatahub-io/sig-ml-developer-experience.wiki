@@ -1,4 +1,4 @@
-# Agenda Notes for July 11th, 2023
+## Notes
 
 * Introduction to the new style of this SIG
 * Review what we have been working on and what is coming soon
@@ -7,3 +7,7 @@
     * Bug fixes & `field-priority` labelled issues
 * Incubation process vs main releases
 * Open forum and other items
+
+## Actions
+
+- [ ] ...

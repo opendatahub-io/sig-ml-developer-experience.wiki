@@ -1,4 +1,4 @@
-## Notes
+## Agenda
 
 * Introduction to the new style of this SIG
 * Review what we have been working on and what is coming soon

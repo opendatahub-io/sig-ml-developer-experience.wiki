@@ -4,7 +4,7 @@
 * Review what we have been working on and what is coming soon
     * Habana & Improved Accelerator Support
     * Explainability - Model Bias
-    * Bug fixes & `field-priority` labelled issues
+    * Bug fixes & `field-priority` labelled issues (from both UX and UI)
 * Incubation process vs main releases
 * Open forum and other items
 

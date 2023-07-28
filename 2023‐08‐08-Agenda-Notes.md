@@ -10,9 +10,8 @@
     * Dashboard UI has been actively working on improving `field-priority` based issues
         * Showing OpenShift Projects in the Dashboard
 * Incubation process updates
-    * We have builds called `nightlies` that is our latest `incubating` features
-      https://quay.io/repository/opendatahub/odh-dashboard?tab=tags
-      quay.io/opendatahub/odh-dashboard:nightly
+    * We have builds called `nightlies` that is our latest `incubating` features <br />
+     [Dashboard Quay Registry](https://quay.io/repository/opendatahub/odh-dashboard?tab=tags) - `quay.io/opendatahub/odh-dashboard:nightly`
     * This is still in the work in progress state and we are looking for feedback on improvements and the content within'
 * Near term non-code related goals
     * Dashboard UI team will look to start documenting our efforts better; the infamous `opendatahub.io/dashboard` label & more

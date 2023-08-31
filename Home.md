@@ -10,11 +10,11 @@ This meeting is part of the Open Data Hub community, which has a calendar. You c
 
 ### When
 
-You can find the meeting on 
+Meeting details:
 
 * Held on [Google Meet](https://meet.google.com/rhj-kdnf-gyi)
 * Monthly on the second Tuesday. 
-* 8am EST
+* 8am Eastern Time
 
 ### Meeting Agendas / Notes
 

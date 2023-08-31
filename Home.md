@@ -12,8 +12,8 @@ This meeting is part of the Open Data Hub community, which has a calendar. You c
 
 You can find the meeting on 
 
-* Held on Google Meet
-* Every 4 weeks on Tuesdays
+* Held on [Google Meet](https://meet.google.com/rhj-kdnf-gyi)
+* Monthly on the second Tuesday. 
 * 8am EST
 
 ### Meeting Agendas / Notes

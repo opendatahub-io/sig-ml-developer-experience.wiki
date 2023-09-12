@@ -12,6 +12,7 @@
 * Process updates
     * Integrating UX / UI processes -- 1 stop shop for all things Dashboard! <br />
      [ODH Dashboard Issues](https://github.com/opendatahub-io/odh-dashboard/issues/new/choose)
+      * [ODH Dashboard Planning](https://github.com/orgs/opendatahub-io/projects/24) board
     * We have builds called `nightlies` that is our latest `incubating` features <br />
      [Dashboard Quay Registry](https://quay.io/repository/opendatahub/odh-dashboard?tab=tags) - `quay.io/opendatahub/odh-dashboard:nightly`
     * This is still in the work in progress state and we are looking for feedback on improvements and the content within'

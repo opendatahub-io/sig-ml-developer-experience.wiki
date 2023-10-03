@@ -13,7 +13,7 @@
     * DS Pipeline Versions Design
 * Dashboard Topics
     * Working on KServe - https://github.com/opendatahub-io/odh-dashboard/issues/1810
-    * Improving the Pipeline effort; cleaning up logs & server-side filtering - https://github.com/opendatahub-io/odh-dashboard/issues/1651
+    * Improving DS Pipeline features; eg. improving logs experience & server-side filtering - https://github.com/opendatahub-io/odh-dashboard/issues/1651
     * Investigations into Model Registry & Edge Deployments from a technical side
     * Working to merge everything into `incubation` and into ODH more consistently
     * Exploring what `view` permissions will take to support for DS Projects

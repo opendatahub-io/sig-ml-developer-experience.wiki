@@ -4,10 +4,10 @@
     * Harshad (IDE Lead) joins us as a SIG Chair
 * Structure change to this meeting
     * We are now 3 pillars of the UI -- IDE, UX, & Dashboard
-    * IDE will have a separate backlog for issues
+    * IDE will have a separate backlog for issues - https://github.com/orgs/opendatahub-io/projects/39
     * UX & Dashboard continue to share a unified backlog - https://github.com/orgs/opendatahub-io/projects/24
 * IDE Topics
-    * TBD
+    * Get properly OpenShift-authenticate in the notebook.-https://github.com/opendatahub-io/kubeflow/issues/158
 * UX Topics
     * KServe Design
     * DS Pipeline Versions Design

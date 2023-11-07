@@ -4,5 +4,8 @@
   * A new set of Workbench images 2023.2 is now available with the OpenDatahub 2.4 release.
   * Jupyterlab 4 is available, Plan to integrate this update in the workbench. [link](https://github.com/opendatahub-io/notebooks/issues/306)
 * UX Topics
+  * KServe updates
+  * Accelerator profile updates
+  * Admin view for custom container sizes
 * Dashboard Topics
 * Open forum and other items

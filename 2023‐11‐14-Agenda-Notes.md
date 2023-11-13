@@ -6,7 +6,6 @@
 * UX Topics
   * KServe updates
   * Accelerator profile updates
-  * Admin view for custom container sizes
 * Dashboard Topics
   * JH References being removed (soon to be merged)
   * OpenShift Projects vs DS Projects (done for a while, late merge to ODH)
